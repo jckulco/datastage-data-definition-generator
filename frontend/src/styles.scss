@@ -1,0 +1,38 @@
+@use '@carbon/react' with ($font-path: '@ibm/plex');
+@use '@carbon/react/scss/spacing' as *;
+
+body { margin: 0; background: var(--cds-background, #fff); }
+
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.app-header { background: #161616; color: #f4f4f4; display: flex; align-items: center; height: 3rem; padding: 0 $spacing-05; border-bottom: 1px solid #393939; }
+.app-header strong { font-weight: 600; margin-right: $spacing-03; }
+.app-header span { color: #c6c6c6; }
+
+.app-body { display: grid; grid-template-columns: 17rem 1fr; flex: 1; }
+.app-side { background: #f4f4f4; border-right: 1px solid #e0e0e0; padding: $spacing-06 $spacing-05; }
+.app-main { padding: $spacing-06 $spacing-07 $spacing-09; max-width: 78rem; }
+
+.app-footer { padding: $spacing-04 $spacing-05; border-top: 1px solid #e0e0e0; color: #6f6f6f; font-size: 0.75rem; text-align: center; }
+.app-footer a { color: #0f62fe; }
+
+.step-title { margin: 0 0 $spacing-02; }
+.step-help { color: #525252; margin: 0 0 $spacing-06; max-width: 52rem; }
+.card { background: #fff; border: 1px solid #e0e0e0; padding: $spacing-06; margin-bottom: $spacing-06; }
+.row { display: grid; gap: $spacing-05; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-bottom: $spacing-05; }
+.driver-note { align-self: end; padding-bottom: $spacing-03; color: #525252; font-size: 0.875rem; }
+
+.row--tight { gap: $spacing-03; }
+.actions { display: flex; gap: $spacing-04; margin-top: $spacing-05; flex-wrap: wrap; align-items: center; }
+.muted { color: #6f6f6f; font-size: 0.875rem; }
+.status-line { margin-top: $spacing-04; }
+.ddl { background: #161616; color: #f4f4f4; padding: $spacing-05; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 0.8125rem; overflow: auto; max-height: 18rem; white-space: pre; margin: 0; }
+.log { background: #f4f4f4; padding: $spacing-04; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 0.75rem; white-space: pre-wrap; max-height: 12rem; overflow: auto; }
+.split { display: grid; grid-template-columns: 20rem 1fr; gap: $spacing-06; }
+.table-list { max-height: 28rem; overflow: auto; border: 1px solid #e0e0e0; }
+.table-list button { display: block; width: 100%; text-align: left; padding: $spacing-03 $spacing-04; border: 0; border-bottom: 1px solid #e0e0e0; background: #fff; cursor: pointer; font: inherit; }
+.table-list button:hover { background: #e8e8e8; }
+.table-list button[aria-current='true'] { background: #edf5ff; box-shadow: inset 3px 0 0 #0f62fe; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: $spacing-02 $spacing-05; margin: 0; }
+.kv dt { color: #525252; }
+.kv dd { margin: 0; }
+@media (max-width: 900px) { .app-body { grid-template-columns: 1fr; } .split { grid-template-columns: 1fr; } .app-side { border-right: 0; border-bottom: 1px solid #e0e0e0; } }

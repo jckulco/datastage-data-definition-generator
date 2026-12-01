@@ -1,0 +1,14 @@
+{
+    "project_name": "proyecto-ejemplo",
+    "project_id": "11111111-2222-4333-8444-555555555555",
+    "created_by": "",
+    "created_at": "",
+    "environment": "cpd4d",
+    "services_info": null,
+    "assets": [
+        {
+            "name": "CREDITO_ejemplo",
+            "type": "tabledef"
+        }
+    ]
+}

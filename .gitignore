@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+frontend/dist/
+.shots/
+__pycache__/
+.pytest_cache/
+*.zip
+drivers/*
+!drivers/README.md
+.DS_Store
+.bob/

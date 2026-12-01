@@ -1,0 +1,5 @@
+# Dependencias de ejecución (lo que instala la imagen de contenedor)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+JPype1>=1.5
+pydantic>=2.6
